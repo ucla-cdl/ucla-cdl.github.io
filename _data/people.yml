@@ -19,7 +19,8 @@
   bib_name: Zamfirescu-Pereira, J.D.
 
 - display_name: "London Bielicke"
-  role: phd
+  role: alum
+  title: MS, UCLA
   interests: Experimental design
   website: "https://londonmae.github.io/"
   image: assets/images/people/london-bielicke.webp
@@ -46,8 +47,8 @@
   bib_name: Xiao, Yuwei
 
 - display_name: "Brooke Simon"
-  role: student
-  title: MS student
+  role: alum
+  title: MS, UCLA
   interests: HCI for expansion of educational tools, hiking, mountains!
   image: assets/images/people/brooke-simon.webp
   bib_name: Simon, Brooke

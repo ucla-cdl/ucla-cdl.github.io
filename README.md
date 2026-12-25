@@ -35,7 +35,7 @@ Workshop papers, demos, posters and theses go in `_bibliography/others.bib` and 
 
 **Add a person:** add an entry to `_data/people.yml`, with a square photo in `assets/images/people/`. Their papers are found by `bib_name`.
 
-**Someone graduates:** in `_data/people.yml`, change their `role` to `alum`, set `title` to their degree (such as `PhD, UCLA`), and add `year` and `next`. They move to the Alumni page.
+**Someone graduates:** in `_data/people.yml`, change their `role` to `alum`, set `title` to their degree (such as `PhD, UCLA`), and add `year` and `next` if you know them. They move to the Alumni page.
 
 ## For production
 GitHub Actions builds the site and deploys the generated `_site` artifact to GitHub Pages.
