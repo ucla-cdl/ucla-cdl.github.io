@@ -1,0 +1,1 @@
+<a href="{{ details }}" data-year="{{ entry.year }}"{% if entry.selected %} data-selected{% endif %} data-line="{% if entry.must %}A person has to {{ entry.must | escape }}.{% else %}{{ entry.ask | escape }}{% endif %}">{{ entry.name }}</a>

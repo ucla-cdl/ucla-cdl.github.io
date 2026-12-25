@@ -1,0 +1,5 @@
+<ul class="past">
+{%- for person in include.people %}
+<li><h3>{% if person.website %}<a href="{{ person.website }}">{{ person.display_name }}</a>{% else %}{{ person.display_name }}{% endif %}</h3><p>{% if person.title %}{{ person.title }}, {% endif %}{{ person.year }}{% if person.next %}<br>Then {{ person.next }}{% endif %}</p>{% include person_papers.html person=person %}</li>
+{%- endfor %}
+</ul>

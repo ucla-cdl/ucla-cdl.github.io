@@ -1,24 +1,19 @@
 ---
-layout: page
+layout: default
 title: Courses
 permalink: /courses/
 ---
 
-## 🤘✨ Winter 2025 Final Showcase -- COME! 
-<div class="news">
-When: <span style="font-weight:bold">Monday, March 17 @ 3:30-5:30pm</span>
-<br>
-Where: <span style="font-weight:bold"><a href="https://maps.app.goo.gl/7BEFgHiWrz1QGpXC6">Engineering VI First Floor</a></span> (<a 
-href="https://maps.app.goo.gl/1wKC7wjJkT4zXRs77">Visitor Parking</a>)
-</div>
+## CS 239: Introduction to Human-Computer Interaction
 
+This studio-based course for graduate students explores the field of Human-Computer Interaction (HCI), covering its history, core concepts, and current research. Students will learn and apply the design process for creating interactive systems, including user research, needfinding, prototyping, and evaluation. With an emphasis on hands-on learning, the course is highly interactive, culminating in a project that students can complete individually or in small groups (strongly encouraged).
 
-Come learn what 10 teams designed and developed over the course of the quarter around the theme of
-<span style="font-weight:bold">Empowering users {with, through, about} data</span>.
+[More course information](https://docs.google.com/document/d/11U6mRCJ223FE_ajKWiLYuXw5qHYmw4_5WZINPUmrSRk/edit?tab=t.0#heading=h.uvv6b2s0nzj)
 
-Teams will share their user research, demo their system implementations (you can try them!), and preview initial evaluation findings.
+### Winter 2025 projects
 
-Projects: 
+Ten teams designed and developed projects around the theme of **empowering users {with, through, about} data**.
+
 - PRViz: Arjun Aggarwal, Annaelle Biaget, Kaiqiao Han, Aman Manvattira, Burak Yetistiren
 - Code of Duty: London Bielicke, Sheriff Issaka, Salman Rahman, Shruti Tyagi
 - Chatty McChatFace: Daniel Kao, Hubert Tang, Kaiwen Xue, Hanger Yang
@@ -29,12 +24,3 @@ Projects:
 - Claude, The Sonnet, and The Wholly Spearmint: Michael Simon, Matthew Workman, Ken Zhou
 - Re-defining Mobility and Accessibility: Medha Kini
 - Privacy Pal: Sruthi Rangarajan, Brooke Simon, Nikhil Suresh
-
-Light refreshments will be provided. 
-
-#### ℹ CS 239: Introduction to Human-Computer Interaction
-For graduate students
-
-This studio-based course explores the field of Human-Computer Interaction (HCI), covering its history, core concepts, and current research. Students will learn and apply the design process for creating interactive systems, including user research, needfinding, prototyping, and evaluation. With an emphasis on hands-on learning, the course is highly interactive, culminating in a project that students can complete individually or in small groups (strongly encouraged).
-
-<a href="https://docs.google.com/document/d/11U6mRCJ223FE_ajKWiLYuXw5qHYmw4_5WZINPUmrSRk/edit?tab=t.0#heading=h.uvv6b2s0nzj"> More course information</a>

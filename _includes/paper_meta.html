@@ -1,0 +1,11 @@
+{%- comment %} Authors, venue and links. Takes entry, and pdf (the lab's own copy, if there is one). {% endcomment -%}
+{%- assign e = include.entry -%}
+{%- assign pdf = include.pdf | default: e.pdf -%}
+<p class="by">{% for a in e.author_array %}{% unless forloop.first %}, {% endunless %}{% if a.last == 'others' %}and others{% else %}{{ a.first }} {% if a.prefix != '' %}{{ a.prefix }} {% endif %}{{ a.last }}{% endif %}{% endfor %}</p>
+<p class="meta"><span>{{ e.venue | default: e.booktitle | default: e.journal | default: e.school }} {{ e.year }}</span>
+{%- if e.award %}<b>{{ e.award }}</b>{% endif %}
+{%- if pdf %}<a href="{{ pdf }}">PDF</a>{% elsif e.doi %}<a href="https://doi.org/{{ e.doi }}">ACM page</a>{% endif %}
+{%- if e.web %}<a href="{{ e.web }}">Website</a>{% endif %}
+{%- if e.code %}<a href="{{ e.code }}">Code</a>{% endif %}
+{%- if e.install %}<a href="{{ e.install }}">Install</a>{% endif %}
+{%- if e.materials %}<a href="{{ e.materials }}">Materials</a>{% endif %}</p>

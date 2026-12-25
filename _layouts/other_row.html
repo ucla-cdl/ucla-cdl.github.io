@@ -1,0 +1,2 @@
+{%- if entry.link contains '://' %}{% assign link = entry.link %}{% endif -%}
+<p><b>{{ entry.title }}</b></p>{% include paper_meta.html entry=entry pdf=link %}

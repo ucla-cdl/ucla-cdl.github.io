@@ -1,72 +1,70 @@
-prof-eunice:
-  display_name: "Eunice Jun"
+# One entry per person. `role` decides where they appear (see `roles` in _config.yml).
+# `bib_name` is the name as written in papers.bib; their papers are then listed automatically.
+# When someone graduates, change their role to alum, set `title` to their degree, and add `year` and `next`.
+
+- display_name: "Eunice Jun"
   role: faculty
-  image: assets/images/people/eunice-jun.webp
-  title: Professor
+  title: Assistant Professor, co-director
   interests: HCI, all things data, causal inference, PL; tea, art, film
-  website: "https://eunicemjun.com"
-  github: emjun
+  website: "https://emjun.github.io"
+  image: assets/images/people/eunice-jun.webp
+  bib_name: Jun, Eunice
 
-# profx:
-#     display_name: "Professor X"
-#     webpage: "http://en.wikipedia.org/wiki/Professor_X"
-#     github: profx
-#     role: faculty
-#     image: /img/people/prof-x.png
-#     bio: Professor
+- display_name: "J.D. Zamfirescu-Pereira"
+  role: faculty
+  title: Assistant Professor, co-director
+  interests: Joint human and AI systems, and helping more people do more with computing
+  website: "https://zamfi.net"
+  image: assets/images/people/jd-zamfirescu-pereira.webp
+  bib_name: Zamfirescu-Pereira, J.D.
 
-grad-bielicke:
-  display_name: "London Bielicke"
-  role: grad
-  image: "assets/images/people/london-bielicke.webp"
-  title: PhD Student
-  interests: experimental design
+- display_name: "London Bielicke"
+  role: phd
+  interests: Experimental design
   website: "https://londonmae.github.io/"
+  image: assets/images/people/london-bielicke.webp
+  bib_name: Bielicke, London
 
-grad-xiao:
-  display_name: "Yuwei Xiao"
-  role: grad
-  image: "assets/images/people/yuwei-xiao.webp"
-  title: PhD Student
-  interests: domain knowledge in statistical analysis; sports (🏀⚽🏈), sitcoms, Xbox, music
-  website: "https://xavierywx.github.io"
+- display_name: "Gloria Guo"
+  role: phd
+  bib_name: Guo, Gloria
 
-grad-mlsimon:
-  display_name: "Michael Simon"
-  role: grad
-  image: "assets/images/people/michael-simon.webp"
-  title: PhD Student
-  interests: Human-centered AI, AI for science, Agentic Systems
-  website: https://mlsimon.com
+- display_name: "Michael Simon"
+  role: phd
+  interests: Human-centered AI, AI for science, agentic systems
+  website: "https://mlsimon.com"
+  image: assets/images/people/michael-simon.webp
+  bib_name: Simon, Michael
 
-grad-simon:
-  display_name: "Brooke Simon"
-  role: grad
-  image: "assets/images/people/brooke-simon.webp"
-  title: MS Student
+- display_name: "Yuwei Xiao"
+  role: phd
+  interests: Domain knowledge in statistical analysis; sports (🏀⚽🏈), sitcoms, Xbox, music
+  image: assets/images/people/yuwei-xiao.webp
+  bib_name: Xiao, Yuwei
+
+- display_name: "Brooke Simon"
+  role: student
+  title: MS student
   interests: HCI for expansion of educational tools, hiking, mountains!
-  website: tbd...
+  image: assets/images/people/brooke-simon.webp
+  bib_name: Simon, Brooke
 
-# alum-a:
-#     display_name: "Alum A"
-#     role: alum
-#     bio: "Ph.D., 2013. Now at Microsoft Research."
-
-ugrad-chung:
-  display_name: "Katie Yung Chung"
-  role: ugrad
-  image: "assets/images/people/katie-yung-chung.webp"
-  title: Undergraduate Student
-  interests: exploring research; digital art & animation, film, music
+- display_name: "Katie Yung Chung"
+  role: student
+  title: Undergraduate student
+  interests: Exploring research; digital art and animation, film, music
   website: "https://bit.ly/katieyungchung"
-# ugrad-alum-a:
-#     display_name: "Past Ugrad A"
-#     role: ugrad-alum
+  image: assets/images/people/katie-yung-chung.webp
+  bib_name: Chung, Katie
 
-# collab-b:
-#     display_name: "Collaborator B With Long Name"
-#     role: collab
-
-# collab-a:
-#     display_name: "Collaborator A"
-#     role: collab
+# Students at other universities who wrote a paper with Eunice.
+# From the mentorship section of Eunice's CV, last updated October 2024.
+- { role: mentee, display_name: Cyrus Vachha, title: "MS student, UC Berkeley", year: "2024", next: PhD student at Princeton, bib_name: "Vachha, Cyrus" }
+- { role: mentee, display_name: Yixiao (Aria) Kang, title: "MS student, UC Berkeley", year: "2024", bib_name: "Kang, Yixiao" }
+- { role: mentee, display_name: Zach Dive, title: "MS student, UC Berkeley", year: "2024", bib_name: "Dive, Zach" }
+- { role: mentee, display_name: Edward Misback, title: "PhD student, University of Washington", year: "2023–2024", bib_name: "Misback, Edward" }
+- { role: mentee, display_name: Ken Gu, title: "PhD student, University of Washington", year: "2022–2023", bib_name: "Gu, Ken" }
+- { role: mentee, display_name: Audrey Lee Seo, title: "PhD student, University of Washington", year: "2021", bib_name: "Seo, Audrey" }
+- { role: mentee, display_name: Melissa Birchfield, title: "BS student, University of Washington", year: "2019–2021", bib_name: "Birchfield, Melissa" }
+- { role: mentee, display_name: Nicole de Moura, title: High school student, year: "2020", next: BS student at the University of Washington, bib_name: "De Moura, Nicole" }
+- { role: mentee, display_name: Blue A. Jo, title: "BS student, University of Washington", year: "2016–2018", bib_name: "Jo, Blue" }

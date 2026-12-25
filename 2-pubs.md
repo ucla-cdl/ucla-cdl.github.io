@@ -1,33 +1,27 @@
 ---
-layout: page
+layout: default
 title: Publications
 permalink: /publications/
+scripts: [publications]
 ---
-<style type="text/css" media="screen">
-    .award {
-        color: red;
-    }
-</style>
-### Conference and journal papers
-------------------------
-*signifies students
+<p class="lead">For each tool, we say what the machine does and what stays with a person. For each study, what we asked and what we found.</p>
+<div id="filter" hidden>
+<div id="topics" role="group" aria-label="Topic"><button type="button" data-topic="" aria-pressed="true">All</button>
+{%- for topic in site.data.topics %}<button type="button" data-topic="{{ topic[0] }}" aria-pressed="false">{{ topic[1] }}</button>{% endfor %}</div>
+<input id="find" type="search" aria-label="Search by title, author or venue" placeholder="Title, author or venue">
+<p id="count" role="status"></p>
+</div>
+<div id="papers">
+{% bibliography %}
+</div>
 
-#### Compter science 
-{% assign bib_file = 'papers.bib' %}
-{% bibliography -f papers.bib --query @*[group=computer science] --bibliography_list_tag ol %}
+<h2>Workshops, demos and posters</h2>
+<div class="others">
+{% bibliography --file others.bib --query @article, @inproceedings --template other_row %}
+</div>
 
-#### Multidisciplinary
-{% assign bib_file = 'papers.bib' %}
-{% bibliography -f {{bib_file}} --query @*[group=multidisciplinary] --bibliography_list_tag ol %}
-
-### Workshop, demo, and poster papers
---------------------
-*signifies students
-^signifies equal contribution
-{% assign bib_file = 'others.bib' %}
-{% bibliography -f {{bib_file}} --bibliography_list_tag ol %}
-
-### Theses
---------------------
-{% assign bib_file = 'others.bib' %}
-{% bibliography -f others.bib --query @*[group=dissertation] --bibliography_list_tag ol %}
+<h2>Theses</h2>
+<div class="others">
+{% bibliography --file others.bib --query @phdthesis --template other_row %}
+</div>
+<p class="note">* student author, ^ equal contribution</p>
