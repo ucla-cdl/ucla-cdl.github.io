@@ -25,9 +25,12 @@
   image: assets/images/people/london-bielicke.webp
   bib_name: Bielicke, London
 
-- display_name: "Gloria Guo"
+- display_name: "Gloria Bingcan Guo"
   role: phd
-  bib_name: Guo, Gloria
+  interests: How people design with AI agents; learning languages, photography
+  website: "https://bguoac.info"
+  image: assets/images/people/gloria-guo.webp
+  bib_name: Guo, Bingcan
 
 - display_name: "Michael Simon"
   role: phd
