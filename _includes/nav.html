@@ -1,0 +1,6 @@
+<nav id="nav" aria-label="Main"><div class="in">
+  <a class="home" href="{{ '/' | relative_url }}">{% unless page.url == '/' %}{% include logo.html %}{% endunless %}<span>UCLA C&amp;DL</span></a>
+  {%- for item in site.navigation %}
+  <a href="{{ item.link | relative_url }}"{% if page.url == item.link %} aria-current="page"{% endif %}>{{ item.title }}</a>
+  {%- endfor %}
+</div></nav>

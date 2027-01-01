@@ -30,20 +30,18 @@ url: "https://ucla-cdl.org" # the base hostname & protocol for your site, e.g. h
 github_username: "ucla-cdl"
 
 # Build settings
-theme: minima
 plugins:
   - jekyll-scholar
-sass:
-  silence_deprecations:
-    - import
-    - global-builtin
-    - color-functions
-    - slash-div
 scholar:
   source: ./_bibliography
   bibliography: papers.bib #, others.bib
-  bibliography_template: bibtemplate
-  repository: 'assets/files'
+  bibliography_template: paper_row
+  bibliography_list_tag: ul
+  repository: 'assets/files' # a PDF named after its bib key is linked automatically
+  details_dir: papers # one page per entry in papers.bib
+  details_layout: paper.html
+  details_link: false # the templates link to the page themselves
+  details_permalink: '/:details_dir/:key/'
   
   sort_by: year, order
   order: descending, ascending
@@ -77,38 +75,24 @@ highlighter: rouge
 # Base pathname for links.
 baseurl: ''
 
-# Sections on the "group" page.
+# Sections on the People page, in order. People are in _data/people.yml.
+# The roles alum and mentee appear on the Alumni page instead.
 roles:
   - key: faculty
-    name: Faculty
-  - key: staff
-    name: Staff
-  - key: postdoc
-    name: Researchers
-  - key: grad
-    name: Graduate Students
-  - key: ugrad
-    name: Undergraduate Students
-  - key: ugrad-alum
-    name: Past Undergraduate Students
-  - key: collab
-    name: Collaborators
-  - key: alum
-    name: Alumni
+    name: Directors
+  - key: phd
+    name: PhD students
+  - key: student
+    name: Master’s and undergraduate students
 
 # Navigation bar links.
-# navigation:
-#   - title: Home
-#     link: /
-#   - title: Group
-#     link: /group
-#   - title: Publications
-#     link: /publications
-#   - title: Courses
-#     link: /courses
-
-
-# Google fonts
-# <link rel="preconnect" href="https://fonts.googleapis.com">
-# <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-# <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet"> 
+navigation:
+  - title: Publications
+    link: /publications/
+  - title: People
+    link: /group/
+  - title: Alumni
+    link: /alumni/
+  - title: Courses
+    link: /courses/
+

@@ -1,0 +1,4 @@
+{%- if include.person.bib_name -%}
+{%- assign author = include.person.bib_name | replace: ", ", ".*" -%}
+<div class="inline">{% bibliography --query @*[author ~= {{author}}] --max 3 --template paper_link %}</div>
+{%- endif -%}

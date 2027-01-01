@@ -1,0 +1,37 @@
+---
+layout: base
+scripts: [spirits, home]
+---
+<header id="dark">
+  <a id="skip" href="#mission">Skip to the rest of the page</a>
+  <div id="glow"></div>
+  {% include nav.html %}
+  <div id="hand">{% include logo.html %}</div>
+  <canvas aria-hidden="true"></canvas>
+  <div id="spirits" hidden>{% bibliography --template paper_spirit %}</div>
+  <a id="caption" tabindex="-1"></a>
+  <div id="title"><h1>Computation &amp; Discovery Lab</h1><p>We build tools for thinking with computers. Every spirit out here is one of our papers. Hold the light up to one.</p></div>
+  <button id="still" type="button" hidden>Pause motion</button>
+</header>
+<section id="mission"><div class="in">
+  <h2>We envision a future where anyone can use technology and data effectively to learn and make informed decisions that advance society.</h2>
+  <p>Our mission is to understand real-world users, design usable abstractions, and develop interactive reasoning approaches that empower people to make data-informed decisions.</p>
+</div></section>
+<section><div class="in">
+  <div class="top"><h2>Selected papers</h2><p>For each tool we build, we say what the machine does and what stays with a person.</p></div>
+  {% bibliography --query @*[selected=true] %}
+  <p class="all"><a href="{{ '/publications/' | relative_url }}">All papers</a></p>
+</div></section>
+<section id="lab"><div class="in">
+  <h2>People</h2>
+  <ul id="faces">
+  {%- for role in site.roles %}{% assign people = site.data.people | where: "role", role.key %}{% for person in people %}
+    <li>{% include face.html person=person %}<p>{{ person.display_name }}</p></li>
+  {%- endfor %}{% endfor %}
+  </ul>
+  <p class="all"><a href="{{ '/group/' | relative_url }}">Meet the lab</a></p>
+</div></section>
+<section><div class="in">
+  <h2>Courses</h2>
+  <p class="all"><a href="{{ '/courses/' | relative_url }}">CS 239: Introduction to Human-Computer Interaction</a></p>
+</div></section>

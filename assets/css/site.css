@@ -1,0 +1,85 @@
+:root{color-scheme:light;--night:#04202f;--deep:#00456b;--pale:#c3e3ff;--wash:#eaf5ff;--flame:#6dabe3;--ink:#05293d;--soft:#36586b;--line:#b9cddb}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:#fff;color:var(--ink);font:400 19px/1.5 "Alegreya Sans",Optima,Candara,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid var(--flame);outline-offset:4px;border-radius:4px}
+.in{width:100%;max-width:1180px;margin:auto;padding-inline:clamp(18px,4vw,48px)}
+h1{font-weight:800;font-size:clamp(42px,5.4vw,72px);line-height:.96;letter-spacing:-.02em}
+h2{font-weight:800;font-size:clamp(30px,3.2vw,42px);line-height:1.05;letter-spacing:-.012em}
+.lead{font-size:clamp(20px,1.8vw,23px);line-height:1.42;max-width:34em;margin-top:18px}
+.all{margin-top:24px;font-weight:700;color:var(--deep)}
+
+/* Header, footer, logo */
+#nav .in{display:flex;flex-wrap:wrap;gap:0 28px;align-items:center;padding-block:14px}
+#nav a{text-decoration:none;padding:10px 0}#nav a:hover,#nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.35em}
+#nav .home{margin-right:auto;display:flex;align-items:center;gap:12px;font-weight:700;text-decoration:none}
+.logo .f0{fill:var(--pale)}.logo .f1{fill:var(--flame)}.logo .f2{fill:var(--deep)}#nav .logo{height:46px;width:auto}
+footer{background:var(--night);color:#eef7ff;padding-block:40px}footer .in{display:flex;flex-wrap:wrap;gap:20px 28px;align-items:center}footer p{margin-right:auto}
+footer .logo{width:44px}footer .logo .f2{fill:#2f7fb0}
+
+/* Pages other than the homepage */
+main{padding-block:clamp(28px,5vw,64px) clamp(64px,8vw,112px)}
+main>h2{margin:clamp(48px,5.5vw,72px) 0 24px}main>h3{font-size:24px;line-height:1.2;margin:36px 0 10px}
+main>p{max-width:42em}main>p+p{margin-top:14px}main>ul:not([class]){list-style:disc;padding-left:1.2em;margin-top:14px;max-width:46em}
+.note{color:var(--soft);margin-top:28px}
+
+/* Papers. jekyll-scholar wraps every list in .bibliography. */
+.paper{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:10px clamp(28px,5vw,72px);padding:26px 0;border-top:1px solid var(--line)}
+.bibliography:has(.paper){border-bottom:1px solid var(--line)}
+.paper h3{font-size:22px;line-height:1.22;font-weight:700}.paper h3 a{text-decoration:none}.paper h3 a:hover{text-decoration:underline}
+.by{color:var(--soft);font-size:17px;line-height:1.4;margin-top:6px}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:2px 16px;margin-top:6px}.meta a{color:var(--deep);font-weight:700}.meta b{background:var(--pale);padding:0 10px;border-radius:99px;font-size:17px;line-height:1.6}
+.framing{font-size:18px;line-height:1.42}.framing p+p{margin-top:8px}.you{color:var(--deep);font-weight:700}
+.others li{max-width:50em;padding:12px 0}
+.inline ul{display:flex;flex-wrap:wrap;gap:0 14px}.inline a{color:var(--deep);font-weight:700}
+
+/* Publications filter */
+#topics{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}#topics button,#find{font:inherit;font-size:18px;color:inherit;min-height:44px;border-radius:99px;border:1px solid var(--line);background:#fff;padding:8px 17px}
+#topics button{cursor:pointer}#topics button:hover{border-color:var(--deep)}#topics [aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+#find{display:block;width:100%;max-width:420px;margin-top:14px}#find::placeholder{color:var(--soft);opacity:1}#count{margin:26px 0 10px;color:var(--soft)}
+
+/* One paper */
+#paper h1{font-size:clamp(34px,4.4vw,58px);line-height:1.02;max-width:20em}#paper .by{font-size:20px;margin-top:16px;max-width:44em}#paper .meta{font-size:20px;margin-top:10px}
+#framing{margin-top:clamp(36px,5vw,60px);font-size:clamp(26px,3.1vw,40px);line-height:1.2;font-weight:500;letter-spacing:-.01em}#framing>p{max-width:24em}
+#den{position:relative;margin-top:26px;border-radius:14px;background:var(--night);color:#eef7ff;min-height:300px;display:grid;grid-template-columns:minmax(0,1fr) 270px;align-items:center;overflow:hidden;font-weight:800}
+#den p{position:relative;padding:32px 0 32px clamp(22px,3.6vw,52px);max-width:19em}#den canvas{position:absolute;inset:0;width:100%;height:100%}
+
+/* People and alumni */
+.face{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px}.none{background:var(--deep)}
+.people{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 28px}.people h3{font-size:22px;line-height:1.15;margin-top:14px}
+.people p,.people .inline{font-size:18px;line-height:1.38;margin-top:5px}.people p{color:var(--soft)}.people .role{color:var(--ink)}
+.people.faculty{grid-template-columns:repeat(2,minmax(0,1fr))}.faculty>li{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:24px;align-items:center}.faculty h3{font-size:28px;margin-top:0}
+.columns{columns:4 200px}.columns li{padding:4px 0}
+.values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 44px}.values h3{font-size:24px;line-height:1.15;margin-bottom:10px}.values ul{list-style:disc;padding-left:1.1em}.values li{margin-top:6px}
+.past{border-top:1px solid var(--line);margin-top:24px}.past>li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,4fr);gap:4px 32px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}.past h3{font-size:22px;line-height:1.2}
+#lost{max-width:260px;margin-top:40px}
+
+/* Homepage: the dark wall */
+#dark{position:relative;height:max(660px,100svh);background:var(--night);color:#eef7ff;overflow:hidden}
+#dark>canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#glow{position:absolute;left:0;top:0;width:1000px;height:1000px;margin:-500px;border-radius:50%;pointer-events:none;background:radial-gradient(closest-side,rgba(109,171,227,.44),rgba(52,124,184,.22) 34%,rgba(20,90,140,.08) 66%,transparent)}
+#dark #nav{position:relative;z-index:4}
+#title{position:absolute;z-index:3;bottom:clamp(34px,7vh,72px);left:max(clamp(18px,4vw,48px),calc(50% - 542px));max-width:600px;pointer-events:none}
+#title h1{font-size:clamp(44px,6.1vw,86px);line-height:.92}#title p{margin-top:18px;font-size:clamp(19px,1.6vw,23px);line-height:1.4;max-width:27em;color:#cfe6f8}
+#spirits a{position:absolute;left:0;top:0;z-index:2;width:64px;height:64px;margin:-38px 0 0 -32px;border-radius:50%;overflow:hidden;color:transparent;font-size:1px;-webkit-tap-highlight-color:transparent}
+#caption{position:absolute;z-index:3;left:0;top:0;width:max-content;max-width:min(290px,78vw);text-align:center;text-decoration:none;color:#fff;text-shadow:0 0 14px var(--night),0 0 6px var(--night);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+#caption.on{opacity:1;visibility:visible}#caption strong{display:block;font-size:23px;line-height:1.1}#caption span{display:block;font-size:18px;line-height:1.28;margin-top:4px;color:#d9eeff;text-wrap:balance}
+#hand{position:absolute;z-index:1;left:0;top:0;width:84px;margin:-54px 0 0 -42px;pointer-events:none;transition:opacity .3s}#hand .logo{display:block;width:100%;overflow:visible}#hand .f0{fill:#d9eeff}#hand .f1{fill:#7bb8ee}#hand .f2{fill:#0d6697}
+#still{position:absolute;z-index:4;right:clamp(12px,3vw,36px);bottom:18px;font:inherit;font-size:16px;color:#a9cbe4;background:none;border:0;padding:12px;min-height:44px;cursor:pointer}#still:hover{color:#fff}
+#skip{position:absolute;z-index:9;left:18px;top:-80px;background:#fff;color:var(--ink);padding:10px 16px}#skip:focus{top:10px}
+
+/* Homepage: the rest */
+section{padding-block:clamp(52px,7vw,96px)}
+#mission{background:var(--pale)}#mission h2{font-size:clamp(30px,3.9vw,52px);line-height:1.08;letter-spacing:-.015em;max-width:21em}#mission p{font-size:clamp(20px,1.8vw,23px);line-height:1.42;max-width:36em;margin-top:22px}
+.top{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:12px clamp(28px,5vw,72px);align-items:end;margin-bottom:28px}
+#lab{background:var(--wash)}#faces{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:20px;margin-top:30px}#faces p{font-size:17px;line-height:1.2;margin-top:10px;font-weight:700}
+
+@media(max-width:800px){
+.paper,.top,.values,.past>li,.people.faculty{grid-template-columns:minmax(0,1fr)}.paper .framing{padding-left:16px;border-left:3px solid var(--pale)}
+.people{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 18px}
+#title{right:18px}#still{bottom:auto;top:104px;right:6px}
+}
+@media(max-width:700px){#den{grid-template-columns:minmax(0,1fr);padding-bottom:210px}#den p{padding-right:22px;padding-bottom:0}}
+@media(max-width:480px){#nav .in{gap:0 20px}#nav .home{width:100%}}

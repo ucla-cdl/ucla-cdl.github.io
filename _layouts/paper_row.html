@@ -1,0 +1,6 @@
+{%- unless page.key == key -%}
+<article class="paper" data-topics="{{ entry.topics }}" data-name="{{ entry.name | escape }}">
+<div><h3><a href="{{ details }}">{{ entry.title }}</a></h3>{% include paper_meta.html entry=entry pdf=link %}</div>
+<div class="framing">{% if entry.must %}<p>{{ entry.who }} A machine can {{ entry.can }}.</p><p class="you">A person still has to {{ entry.must }}.</p>{% else %}<p>{{ entry.ask }}</p><p>{{ entry.found }}</p>{% endif %}</div>
+</article>
+{%- endunless -%}

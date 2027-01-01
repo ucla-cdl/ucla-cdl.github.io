@@ -1,0 +1,17 @@
+---
+layout: base
+scripts: [spirits, paper]
+---
+{%- comment %} The page jekyll-scholar makes for each entry in papers.bib. {% endcomment -%}
+{%- assign entry = page.entry -%}
+{% include nav.html %}
+<main class="in">
+  <div id="paper"><h1>{{ entry.title }}</h1>{% include paper_meta.html entry=entry pdf=page.link %}</div>
+  <div id="framing">
+    <p>{% if entry.must %}{{ entry.who }} A machine can {{ entry.can }}.{% else %}{{ entry.ask }}{% endif %}</p>
+    <div id="den" data-key="{{ page.key }}"><canvas aria-hidden="true"></canvas><p>{% if entry.must %}A person still has to {{ entry.must }}.{% else %}{{ entry.found }}{% endif %}</p></div>
+  </div>
+  {%- assign topic = entry.topics | split: ", " | first %}
+  <h2>More on {{ site.data.topics[topic] | downcase | replace: " ai", " AI" }}</h2>
+  {% bibliography --query @*[topics ~= {{topic}}] --max 4 %}
+</main>
